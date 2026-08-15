@@ -1,18 +1,21 @@
 # Aula-WEB
 Aula de Web- comandos para a loja 
-______________________________________________________
+________________________________________________________________
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-    
-    <table border="1" cellpadding="10" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
+   <center><h1 style="background-color: crimson;">Loja da WEB🛒</h1></center>
+    <hr>
+    <table border="3" cellpadding="10" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
   <thead>
-    <tr style="background-color: #f2f2f2;">
+    <tr style="background-color: #eb5757;">
       <th>Imagem</th>
       <th>Descrição</th>
       <th>Valor</th>
@@ -21,100 +24,56 @@ ______________________________________________________
   <tbody>
     <tr>
       <td>
-        <img src="img/SmartPhoneMotorola.webp" alt="Foto do Produto" width="100" height="100" style="object-fit: cover;">
+        <img src="img/Camera.jpg" alt="Câmera Canon" width="100" height="100" style="object-fit: cover;">
       </td>
       <td>
-        <strong>Nome do Produto</strong><br>
-        Escreva aqui os detalhes do produto, como tamanho, cor e material.
-      </td>
-      <td>R$ 99,90</td>
-    </tr>
-  </tbody>
-</table>         
-
-</body>
-</html>
-
-##############################  PARTE DOIS ############################################
-_____________________________________________________________________________________________
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-    <table border="1" cellpadding="10" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
-  <thead>
-    <tr style="background-color: #f2f2f2;">
-      <th>Imagem</th>
-      <th>Descrição</th>
-      <th>Valor</th>
-    </tr>
-  </thead>
-  <tbody>
+        <strong>Câmera</strong><br>
+        Marca: Canon <br>
+        Cor: preta <br>
+        Com lente
+       </td>
+       <td>R$ 2780,90</td>
+     </tr>
+       
     <tr>
-      <td>
-        <img src="img/images (2).jfif" alt="Foto do Produto" width="70" height="70" style="object-fit: cover;">
-      </td>
-      <td>
-        <strong>Carro seminovo</strong><br>
-        Cor: Azul
-        Tipo: 
-      </td>
-      <td>R$ 99,90</td>
-    </tr>
-  </tbody>
-</table>         
+        <td>
+            <img src="img/Relogio.jpg" alt="Relógio" width="100" height="100" style="object-fit: cover;">
+        </td>
+        <td>
+            <strong>Relógio</strong><br>
+            Cor: marrom<br>
+            Tipo: ponteiro 
+        </td>
+        <td>R$ 29,99</td>
+      </tr>
 
-<table border="1" cellpadding="10" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
-    <thead>
-      <tr style="background-color: #f2f2f2;">
-        <th>Imagem</th>
-        <th>Descrição</th>
-        <th>Valor</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
+    <tr>
         <td>
-          <img src="img/images (3).jfif" alt="Foto do Produto" width="70" height="70" style="object-fit: cover;">
+            <img src="img/Estilingue.jpg" alt="Estilingue de madeira" width="100" height="100" style="object-fit: cover;">
         </td>
         <td>
-          <strong>Peixe dourado</strong><br>
-          Cor: dourado 
-          tamanho: 10cm 
-          sexo:macho
+            <strong>Estilingue</strong><br>
+            Cor: marrom<br>
+            Material: madeira 
         </td>
-        <td>R$ 29,90</td>
-      </tr>
-    </tbody>
-  </table>    
-  
-  <table border="1" cellpadding="10" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
-    <thead>
-      <tr style="background-color: #f2f2f2;">
-        <th>Imagem</th>
-        <th>Descrição</th>
-        <th>Valor</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
+        <td>R$ 19,99</td>
+    </tr>
+
+     <tr>
         <td>
-          <img src="img/images.jfif" alt="Foto do Produto" width="70" height="70" style="object-fit: cover;">
+            <img src="img/Carro.jpg" alt="Carro" width="100" height="100" style="object-fit: cover;">
         </td>
         <td>
-          <strong>Carro Antigo</strong><br>
-          Cor: Azul claro 
-          Tipo: manual
+            <strong>Carro</strong><br>
+            Cor: preto<br>
+            Marca: Hyundai <br>
+            Modelo: SUV
+
         </td>
-        <td>R$ 99.580,90</td>
-      </tr>
-    </tbody>
-  </table>         
+        <td>R$ 146.889,80</td>
+    </tr>
+</tbody>
+</table>
 
 </body>
 </html>
