@@ -10,7 +10,7 @@ ________________________________________________________________
     <title>Document</title>
 </head>
 
-<body>
+<body style="background-color: rgb(219, 216, 211);">
    <center><h1 style="background-color: crimson;">Loja da WEB🛒</h1></center>
     <hr>
     <table border="3" cellpadding="10" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
