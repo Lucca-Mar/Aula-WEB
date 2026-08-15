@@ -13,7 +13,7 @@ ________________________________________________________________
 <body style="background-color: rgb(219, 216, 211);">
    <center><h1 style="background-color: crimson;">Loja da WEB🛒</h1></center>
     <hr>
-    <table border="3" cellpadding="10" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
+    <table border="5" cellpadding="12" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
   <thead>
     <tr style="background-color: #eb5757;">
       <th>Imagem</th>
@@ -27,10 +27,14 @@ ________________________________________________________________
         <img src="img/Camera.jpg" alt="Câmera Canon" width="100" height="100" style="object-fit: cover;">
       </td>
       <td>
-        <strong>Câmera</strong><br>
+        <strong>CÂMERA</strong><br>
         Marca: Canon <br>
         Cor: preta <br>
-        Com lente
+         Tamanho:
+         10cm de largura<br>
+         9cm de altura <br>
+         Resolução: 48mp
+         
        </td>
        <td>R$ 2780,90</td>
      </tr>
@@ -40,9 +44,13 @@ ________________________________________________________________
             <img src="img/Relogio.jpg" alt="Relógio" width="100" height="100" style="object-fit: cover;">
         </td>
         <td>
-            <strong>Relógio</strong><br>
+            <strong>RELÓGIO</strong><br>
             Cor: marrom<br>
-            Tipo: ponteiro 
+            Tipo: ponteiro <br>
+            Tamanho: <br>
+            10cm de largura <br>
+            11cm de altura
+
         </td>
         <td>R$ 29,99</td>
       </tr>
@@ -52,9 +60,10 @@ ________________________________________________________________
             <img src="img/Estilingue.jpg" alt="Estilingue de madeira" width="100" height="100" style="object-fit: cover;">
         </td>
         <td>
-            <strong>Estilingue</strong><br>
+            <strong>ESTILINGUE</strong><br>
             Cor: marrom<br>
-            Material: madeira 
+            Material: madeira <br>
+            Tamanho: 18,6cm
         </td>
         <td>R$ 19,99</td>
     </tr>
@@ -64,10 +73,14 @@ ________________________________________________________________
             <img src="img/Carro.jpg" alt="Carro" width="100" height="100" style="object-fit: cover;">
         </td>
         <td>
-            <strong>Carro</strong><br>
+            <strong>CARRO</strong><br>
             Cor: preto<br>
             Marca: Hyundai <br>
-            Modelo: SUV
+            Modelo: SUV <br>
+            Tamanho: <br>
+             4,33 metros de comprimento<br>
+             1,79 metro de largura<br>
+             1,63 metro de altura
 
         </td>
         <td>R$ 146.889,80</td>
@@ -76,4 +89,4 @@ ________________________________________________________________
 </table>
 
 </body>
-</html> 
+</html>
