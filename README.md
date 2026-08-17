@@ -1,6 +1,5 @@
 # Aula-WEB
-Aula de Web- comandos para a loja 
-________________________________________________________________
+_______________________________________________________________
 
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -11,7 +10,7 @@ ________________________________________________________________
 </head>
 
 <body style="background-color: rgb(219, 216, 211);">
-   <center><h1 style="background-color: crimson;">Loja da WEB🛒</h1></center>
+   <center><strong style="color: aliceblue;"><h1 style="background-color: crimson;">Loja da WEB🛒</h1></strong></center>
     <hr>
     <table border="5" cellpadding="12" cellspacing="0" style="width: 100%; border-collapse: collapse; text-align: left;">
   <thead>
@@ -19,6 +18,7 @@ ________________________________________________________________
       <th>Imagem</th>
       <th>Descrição</th>
       <th>Valor</th>
+
     </tr>
   </thead>
   <tbody>
@@ -89,4 +89,4 @@ ________________________________________________________________
 </table>
 
 </body>
-</html>
+</html>     
