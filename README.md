@@ -70,23 +70,18 @@ _______________________________________________________________
 
      <tr>
         <td>
-            <img src="img/Carro.jpg" alt="Carro" width="100" height="100" style="object-fit: cover;">
+            <img src="img/bb pensativo.jpg" alt="Quadro" width="100" height="100" style="object-fit: cover;">
         </td>
         <td>
-            <strong>CARRO</strong><br>
-            Cor: preto<br>
-            Marca: Hyundai <br>
-            Modelo: SUV <br>
-            Tamanho: <br>
-             4,33 metros de comprimento<br>
-             1,79 metro de largura<br>
-             1,63 metro de altura
+            <strong>Quadro</strong><br>
+             largura: 179cm <br>
+             altura: 85cm 
 
         </td>
-        <td>R$ 146.889,80</td>
+        <td>R$ 289,90</td>
     </tr>
 </tbody>
 </table>
 
 </body>
-</html>     
+</html>         
